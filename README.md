@@ -36,6 +36,10 @@ A Whisper-based transcriber for animal sounds: listening to sea life (whales, do
 A transcriber that cleans the audio, listens carefully, cleans errors from the speech, and gives a final clean transcript on the display.
 - **Stack:** Python · Whisper · Audio processing · NLP cleanup
 
+### 🟢 [SmartNote](https://github.com/aliawan2007/SmartNote) — AI Daily Notes
+My smart daily-notes app (green logo): AI listens, transcribes, puts it into organized notes, and reminds me — built with a lot of work so ideas are never forgotten.
+- **Stack:** AI transcription · Notes · Reminders
+
 ### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
 Detect-only, on-device Android app (Kotlin) that scans BLE/Wi-Fi to flag Bluetooth trackers, Remote ID drones, and camera-like Wi-Fi devices. Tap-to-find guidance, room sweeps, and survey exports — nothing leaves your phone: no accounts, no cloud, no analytics.
 
