@@ -32,6 +32,10 @@ My main project: a personal AI companion I carry with me for daily life — tran
 A Whisper-based transcriber for animal sounds: listening to sea life (whales, dolphins, fish), dogs, cats, and birds, transcribing their clicks, whistles, songs, barks, meows, and chirps to find patterns — so we can understand animal communication, and one day communicate with them. It started with sea life and expands to all animals.
 - **Stack:** Python · Whisper · Audio processing · Machine learning
 
+### 🎙️ [ClearVoice](https://github.com/aliawan2007/ClearVoice) — Human Speech Transcriber
+A transcriber that cleans the audio, listens carefully, cleans errors from the speech, and gives a final clean transcript on the display.
+- **Stack:** Python · Whisper · Audio processing · NLP cleanup
+
 ### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
 Detect-only, on-device Android app (Kotlin) that scans BLE/Wi-Fi to flag Bluetooth trackers, Remote ID drones, and camera-like Wi-Fi devices. Tap-to-find guidance, room sweeps, and survey exports — nothing leaves your phone: no accounts, no cloud, no analytics.
 
