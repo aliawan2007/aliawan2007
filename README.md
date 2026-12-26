@@ -48,6 +48,10 @@ Live verification assistant for news channels to install in their newsroom/broad
 Watches driver sleep/fatigue, sees 360° around the car with sensors, warns early, and brakes automatically to stop accidents before impact.
 - **Stack:** Python · AI/Computer Vision · Sensors · Embedded · Automotive safety
 
+### ⌚ [QuitGuard](https://github.com/aliawan2007/QuitGuard) — Recovery Bracelet
+Voluntary bracelet for people who want to quit addiction: detects going near trigger product/place, alerts wearer, informs support controller to check on them. Consent-based help, not punishment.
+- **Stack:** ESP32 · Sensors/GPS · Python · Android · Recovery support
+
 ### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
 Detect-only, on-device Android app (Kotlin) that scans BLE/Wi-Fi to flag Bluetooth trackers, Remote ID drones, and camera-like Wi-Fi devices. Tap-to-find guidance, room sweeps, and survey exports — nothing leaves your phone: no accounts, no cloud, no analytics.
 
