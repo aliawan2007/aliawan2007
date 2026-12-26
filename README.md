@@ -19,3 +19,17 @@ It's also a **defender**: against misinformation, fake news, scams, and hackers 
 - Learning Spanish for daily life in Madrid
 
 > "I passed that stage of bad time — I'll keep it all in my mind."
+
+## Projects
+
+### 🛡️ AegisAI — Personal Companion & Defender AI *(building now)*
+My main project: a personal AI companion I carry with me for daily life — translation, reminders for things and ideas I forget, email help, and an end-of-day review so I stay less distracted. AegisAI is also a **defender** against misinformation, fake news, scams, and hackers who loot people: checking suspicious links/messages, explaining bank alerts and official letters in plain language, and helping people clean their phone/computer — openly and only with permission.
+- **Now:** Python/FastAPI backend running locally (Uvicorn), connecting a local LLM, Android chat app next
+- **Later:** a small ESP32 device that can see, hear, and talk a little, connected to the same brain
+- **Stack:** Python · FastAPI · Uvicorn · local LLM · Linux · Android
+
+### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
+Detect-only, on-device Android app (Kotlin) that scans BLE/Wi-Fi to flag Bluetooth trackers, Remote ID drones, and camera-like Wi-Fi devices. Tap-to-find guidance, room sweeps, and survey exports — nothing leaves your phone: no accounts, no cloud, no analytics.
+
+### 🐧 Linux Lab — Dual-Boot & Home Network
+Linux Mint dual-boot setups (ASUS laptop + MacBook Pro), GRUB/boot repair, and defensive home-network monitoring with tools like Wireshark, SpiderFoot, and arp-scan — on my own devices and network.
