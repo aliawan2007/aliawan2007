@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ali 👋
 
-<!--
-**aliawan2007/aliawan2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Based in **Madrid, Spain**. I'm building **AegisAI** — a personal companion and defender AI that I carry with me.
 
-Here are some ideas to get you started:
+## 🤖 AegisAI
+A companion bot to help with daily life: translation, reminders for things and ideas I forget, email and everyday work, listening through the day and discussing it at the end — so I stay less distracted.
+Later, when resources allow: a small ESP32 device that can see, hear, and talk a little, connected to the same brain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+It's also a **defender**: against misinformation, fake news, scams, and hackers looting people. Security help for people who ask, openly and with permission.
+
+## 🛠️ What I'm learning & using
+- Python · FastAPI · Uvicorn
+- Linux (Mint) — daily driver, dual-boot setups
+- Security & OSINT (defensive): SpiderFoot, Wireshark, network monitoring on my own devices
+- Android
+
+## 🌱 Currently
+- Building the AegisAI backend and connecting a local LLM
+- Learning Spanish for daily life in Madrid
+
+> "I passed that stage of bad time — I'll keep it all in my mind."
