@@ -40,6 +40,10 @@ A transcriber that cleans the audio, listens carefully, cleans errors from the s
 My smart daily-notes app (green logo): AI listens, transcribes, puts it into organized notes, and reminds me — built with a lot of work so ideas are never forgotten.
 - **Stack:** AI transcription · Notes · Reminders
 
+### 🚨 [TruthAlert](https://github.com/aliawan2007/TruthAlert) — Live Newsroom Verification AI
+Live verification assistant for news channels to install in their newsroom/broadcast: verifies news in real time, alerts anchors/producers "this is false/fake/exaggerated — do not say that yet", separates confirmed vs unconfirmed vs false — e.g. a home cylinder blast must not become a terror attack. Stick near reality.
+- **Stack:** Python · AI/NLP · OSINT · News verification · Real-time alerts
+
 ### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
 Detect-only, on-device Android app (Kotlin) that scans BLE/Wi-Fi to flag Bluetooth trackers, Remote ID drones, and camera-like Wi-Fi devices. Tap-to-find guidance, room sweeps, and survey exports — nothing leaves your phone: no accounts, no cloud, no analytics.
 
