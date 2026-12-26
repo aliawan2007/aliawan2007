@@ -28,8 +28,8 @@ My main project: a personal AI companion I carry with me for daily life — tran
 - **Later:** a small ESP32 device that can see, hear, and talk a little, connected to the same brain
 - **Stack:** Python · FastAPI · Uvicorn · local LLM · Linux · Android
 
-### 🌊 [SeaWhisper](https://github.com/aliawan2007/SeaWhisper) — Marine Life Sound Transcriber
-A Whisper-based transcriber for sea-life sounds: listening to sea mammals and fish, transcribing their clicks, whistles, and songs to find patterns — so we can understand them, and one day communicate with them.
+### 🌊 [SeaWhisper](https://github.com/aliawan2007/SeaWhisper) — Animal Sound Transcriber
+A Whisper-based transcriber for animal sounds: listening to sea life (whales, dolphins, fish), dogs, cats, and birds, transcribing their clicks, whistles, songs, barks, meows, and chirps to find patterns — so we can understand animal communication, and one day communicate with them. It started with sea life and expands to all animals.
 - **Stack:** Python · Whisper · Audio processing · Machine learning
 
 ### 📱 [n0rma-android](https://github.com/aliawan2007/n0rma-android) — Home Counter-Surveillance for Android
